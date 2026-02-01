@@ -61,10 +61,8 @@ color-detection-webcam/
 │   ├── main.py        # Webcam capture & contour-based detection
 │   └── util.py        # HSV limit helper function
 │
-├── requirements.txt
 ├── README.md
-└── assets/
-    └── demo.png       # Optional screenshot
+
 ```
 
 ---
